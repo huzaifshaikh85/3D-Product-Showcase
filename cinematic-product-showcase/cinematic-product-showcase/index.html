@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#080a0d">
+    <title>FORME — Objects of Tomorrow</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script
+        type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js","gsap":"https://cdn.jsdelivr.net/npm/gsap@3.14.2/index.js","gsap/ScrollTrigger":"https://cdn.jsdelivr.net/npm/gsap@3.14.2/ScrollTrigger.js"}}</script>
+</head>
+
+<body>
+    <div class="noise"></div>
+    <div class="loader" id="loader"><b>F<span>/</span></b>
+        <div class="loadline"><i></i></div><small>PREPARING THE EXPERIENCE</small>
+    </div>
+    <header><a class="brand" href="#">F<span>/</span>FORME</a>
+        <nav><a href="#collection">COLLECTION</a><a href="#craft">THE CRAFT</a><a href="#details">DETAILS</a></nav>
+        <button id="bag">BAG <span id="count">0</span></button>
+    </header>
+    <main>
+        <section class="hero" id="top">
+            <div class="gridbg"></div>
+            <div class="copy">
+                <p class="eyebrow"><i></i> OBJECTS OF TOMORROW / 2026</p>
+                <h1>DESIGNED<br><em>TO MOVE</em><b>.</b></h1>
+                <p class="sub">Technology, shaped with intention.<br>Meet the new essentials from FORME.</p><a
+                    class="circlelink" href="#collection">EXPLORE<br>COLLECTION <span>↘</span></a>
+            </div>
+            <div class="stage">
+                <div class="orbit"></div>
+                <div class="orbit second"></div>
+                <div class="stagelabel top">01 — FORM / FUNCTION</div>
+                <div id="canvas"></div>
+                <div class="stagelabel bottom">ROTATE WITH YOUR CURSOR <i>↗</i></div>
+            </div>
+            <div class="herofoot">SCROLL TO DISCOVER <i></i><span>SCROLL / 01—04</span></div>
+            <div class="side">ENGINEERED FOR EVERY DAY. ELEVATED FOR EVERY MOMENT.</div>
+        </section>
+        <div class="ticker">
+            <div>LESS, BUT BETTER　✳　FORM FOLLOWS FEELING　✳　MADE TO MATTER　✳　LESS, BUT BETTER　✳　FORM FOLLOWS
+                FEELING　✳　MADE TO MATTER　✳</div>
+        </div>
+        <section class="collection section" id="collection">
+            <div class="heading reveal">
+                <div>
+                    <p class="eyebrow">THE COLLECTION / 001—003</p>
+                    <h2>Everyday icons.<br><em>Extraordinary detail.</em></h2>
+                </div>
+                <p>A considered collection of personal technology. Select an object to bring it into focus.</p>
+            </div>
+            <div class="products">
+                <article class="card active" data-product="phone"><button>
+                        <div class="cardart">
+                            <div class="mini phone"><i></i><b></b></div>
+                        </div>
+                        <div class="meta">01 / MOBILE <span>↗</span></div>
+                        <div class="cardtitle">
+                            <h3>AURA ONE</h3><b>₹ 79,900</b>
+                        </div>
+                        <p>A clearer perspective on everything.</p>
+                    </button></article>
+                <article class="card" data-product="headphones"><button>
+                        <div class="cardart">
+                            <div class="mini cans"><i></i></div>
+                        </div>
+                        <div class="meta">02 / AUDIO <span>↗</span></div>
+                        <div class="cardtitle">
+                            <h3>SONIC PRO</h3><b>₹ 24,900</b>
+                        </div>
+                        <p>Silence the noise. Hear the detail.</p>
+                    </button></article>
+                <article class="card" data-product="watch"><button>
+                        <div class="cardart">
+                            <div class="mini watch"><i></i><b>10:09</b></div>
+                        </div>
+                        <div class="meta">03 / WEARABLE <span>↗</span></div>
+                        <div class="cardtitle">
+                            <h3>PULSE S</h3><b>₹ 32,900</b>
+                        </div>
+                        <p>A little more in tune with you.</p>
+                    </button></article>
+            </div>
+        </section>
+        <section class="craft" id="craft">
+            <div class="craftcopy">
+                <p class="eyebrow reveal">A CLOSER LOOK / 002</p>
+                <h2 class="reveal">A study in<br><em>precision.</em></h2>
+                <p class="crafttext reveal">Every curve has a purpose. Every material has been chosen for the way it
+                    feels, performs and lasts. Nothing added without reason.</p>
+                <div class="spec reveal">
+                    <div><span>01</span>Purposeful geometry <b>↗</b></div>
+                    <div><span>02</span>Materials with meaning <b>↗</b></div>
+                    <div><span>03</span>Details, considered <b>↗</b></div>
+                </div>
+            </div>
+            <div class="craftvisual">
+                <div class="rings"></div>
+                <div class="rings r2"></div><strong>FORME</strong><small>FORM / FUNCTION / FEELING</small>
+            </div>
+        </section>
+        <section class="features section" id="details">
+            <div class="featuretop">
+                <p class="eyebrow">THE FORME STANDARD</p><small>BUILT AROUND YOU — NOT THE OTHER WAY AROUND.</small>
+            </div>
+            <div class="featuregrid">
+                <article class="reveal"><span>01</span>
+                    <h3>Considered<br>design.</h3>
+                    <p>Clean silhouettes and tactile finishes, made to feel right in your hands.</p>
+                </article>
+                <article class="reveal"><span>02</span>
+                    <h3>Quietly<br>powerful.</h3>
+                    <p>Thoughtful technology that works beautifully without asking for attention.</p>
+                </article>
+                <article class="reveal"><span>03</span>
+                    <h3>Made to<br>stay.</h3>
+                    <p>Durable materials and timeless forms designed beyond the next trend.</p>
+                </article>
+            </div>
+        </section>
+        <section class="closing">
+            <p class="eyebrow reveal">THE NEXT EVERYDAY</p>
+            <h2 class="reveal">Make room<br>for <em>better.</em></h2><a class="closinglink" href="#collection">DISCOVER
+                THE COLLECTION <span>↗</span></a><b>F<span>/</span></b>
+        </section>
+    </main>
+    <footer><a class="brand" href="#">F<span>/</span>FORME</a>
+        <p>OBJECTS OF TOMORROW.</p><small>© 2026 FORME STUDIO</small>
+    </footer>
+    <div class="toast" id="toast"></div>
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
